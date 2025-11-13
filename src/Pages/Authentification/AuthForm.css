@@ -1,0 +1,99 @@
+.auth-container {
+    font-family: 'Arial', sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f0f2f5;
+    margin: 0;
+}
+
+.auth-form-container {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 500px;
+}
+
+.auth-form h2 {
+    margin-bottom: 1.5rem;
+    color: #333;
+    text-align: center;
+}
+
+.input-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #333;
+    font-weight: bold;
+}
+
+.input-wrapper {
+    display: block;
+    width: 100%;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 0.75rem;
+    /* Augmenté de 0.5rem à 0.75rem */
+    transition: all 0.3s ease;
+}
+
+.input-wrapper i {
+    margin-right: 0.75rem;
+    /* Augmenté de 0.5rem à 0.75rem */
+    color: #888;
+}
+
+.input-wrapper input {
+
+    border: none;
+    flex: 1;
+    padding: 0.75rem;
+    /* Augmenté de 0.5rem à 0.75rem */
+}
+
+.input-wrapper input:focus {
+    border: none;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.button {
+    width: 100%;
+    padding: 1rem;
+    /* Augmenté de 0.75rem à 1rem */
+    border: none;
+    border-radius: 5px;
+    background-color: #007bff;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #0056b3;
+}
+
+.auth-link {
+    text-decoration: none;
+    color: #007bff;
+    font-size: 0.9rem;
+    margin-top: 10px;
+    display: block;
+}
+
+.auth-link:hover {
+    text-decoration: underline;
+}
